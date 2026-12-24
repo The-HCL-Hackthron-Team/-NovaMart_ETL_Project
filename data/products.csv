@@ -1,0 +1,41 @@
+product_id,product_name,category,standard_price,active_flag
+P001,Product 1,HOME ,101,Y
+P002,Product 2,grocery,102,Y
+P003,Product 3, Electronics,103,Y
+P004,Product 4, Electronics,104,Y
+P005,Product 5,HOME ,105,Y
+P006,Product 6, Electronics,106,Y
+P007,Product 7, Electronics,107,Y
+P008,Product 8, Electronics,108,Y
+P009,Product 9,grocery,109,Y
+P010,Product 10,grocery,110,Y
+P011,Product 11, Electronics,111,Y
+P012,Product 12, Electronics,112,Y
+P013,Product 13,grocery,113,Y
+P014,Product 14,grocery,114,Y
+P015,Product 15,grocery,115,Y
+P016,Product 16, Electronics,116,Y
+P017,Product 17,HOME ,117,Y
+P018,Product 18, Electronics,118,Y
+P019,Product 19,HOME ,119,Y
+P020,Product 20,HOME ,120,Y
+P021,Product 21,HOME ,121,Y
+P022,Product 22, Electronics,122,Y
+P023,Product 23,HOME ,123,Y
+P024,Product 24, Electronics,124,Y
+P025,Product 25,grocery,125,Y
+P026,Product 26,HOME ,126,Y
+P027,Product 27,grocery,127,Y
+P028,Product 28,grocery,128,Y
+P029,Product 29, Electronics,129,Y
+P030,Product 30,grocery,130,Y
+P031,Product 31,HOME ,131,Y
+P032,Product 32,HOME ,132,Y
+P033,Product 33, Electronics,133,Y
+P034,Product 34, Electronics,134,Y
+P035,Product 35,grocery,135,Y
+P036,Product 36, Electronics,136,Y
+P037,Product 37, Electronics,137,Y
+P038,Product 38,HOME ,138,N
+P039,Product 39,HOME ,139,N
+P040,Product 40, Electronics,140,N

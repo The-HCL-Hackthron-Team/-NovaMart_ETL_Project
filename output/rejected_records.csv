@@ -1,0 +1,8 @@
+order_id,order_date,customer_id,product_id,quantity,unit_price,discount,store_id,rejection_reason
+O0002,2026-12-03,C027,P029,three,129,0,S008,bad quantity; bad discount
+O0003,2026-12-04,C029,P999,2,127,20,S029,unknown product
+O0004,31-02-2026,C014,P028,3,128,0,S002,invalid order_date
+O0005,2026-12-06,C017,P040,3,103,0,S017,inactive product
+O0006,2026-12-07,C015,P014,4,114,99999,S005,bad discount
+,2026-12-08,C004,P021,3,121,20,S004,missing order_id
+O0001,2026-12-02,C013,P027,4,127,0,S008,duplicate order_id

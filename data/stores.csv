@@ -1,0 +1,31 @@
+store_id,store_name,city,region
+S001,Store 1, mumbai ,South 
+S002,Store 2,Bengaluru,north
+S003,Store 3, mumbai ,South 
+S004,Store 4, mumbai ,north
+S005,Store 5,DELHI,north
+S006,Store 6,DELHI,South 
+S007,Store 7,Bengaluru,north
+S008,Store 8,DELHI,north
+S009,Store 9,DELHI,South 
+S010,Store 10,Bengaluru,South 
+S011,Store 11,DELHI,South 
+S012,Store 12, mumbai ,South 
+S013,Store 13,Bengaluru,South 
+S014,Store 14, mumbai ,South 
+S015,Store 15,DELHI,north
+S016,Store 16,DELHI,South 
+S017,Store 17, mumbai ,South 
+S018,Store 18,Bengaluru,South 
+S019,Store 19,Bengaluru,South 
+S020,Store 20, mumbai ,South 
+S021,Store 21,DELHI,South 
+S022,Store 22,Bengaluru,South 
+S023,Store 23, mumbai ,South 
+S024,Store 24, mumbai ,north
+S025,Store 25,Bengaluru,north
+S026,Store 26,Bengaluru,north
+S027,Store 27, mumbai ,north
+S028,Store 28,Chennai,north
+S029,Store 29,DELHI,north
+S030,Store 30,Bengaluru,South 

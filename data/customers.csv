@@ -1,0 +1,41 @@
+customer_id,customer_name,email,city,registration_date
+C001,Customer 1,user1@mail.com, mumbai ,2026-12-02
+C002,Customer 2,user2@mail.com,DELHI,2026-12-03
+C003,Customer 3,user3@mail.com,Bengaluru,2026-12-04
+C004,Customer 4,user4@mail.com,Chennai,2026-12-05
+C005,Customer 5,user5@mail.com,Chennai,2026-12-06
+C006,Customer 6,user6@mail.com, mumbai ,2026-12-07
+C007,Customer 7,user7@mail.com,Bengaluru,2026-12-08
+C008,Customer 8,user8@mail.com,Bengaluru,2026-12-09
+C009,Customer 9,user9@mail.com,Bengaluru,2026-12-10
+C010,Customer 10,user10@mail.com,Chennai,2026-12-11
+C011,Customer 11,user11@mail.com,DELHI,2026-12-12
+C012,Customer 12,user12@mail.com,Bengaluru,2026-12-13
+C013,Customer 13,user13@mail.com, mumbai ,2026-12-14
+C014,Customer 14,user14@mail.com,DELHI,2026-12-15
+C015,Customer 15,user15@mail.com,DELHI,2026-12-16
+C016,Customer 16,user16@mail.com, mumbai ,2026-12-17
+C017,Customer 17,user17@mail.com,Bengaluru,2026-12-18
+C018,Customer 18,user18@mail.com,DELHI,2026-12-19
+C019,Customer 19,user19@mail.com, mumbai ,2026-12-20
+C020,Customer 20,user20@mail.com,Bengaluru,2026-12-01
+C021,Customer 21,user21@mail.com,DELHI,2026-12-02
+C022,Customer 22,user22@mail.com,DELHI,2026-12-03
+C023,Customer 23,user23@mail.com, mumbai ,2026-12-04
+C024,Customer 24,user24@mail.com, mumbai ,2026-12-05
+C025,Customer 25,user25@mail.com,DELHI,2026-12-06
+C026,Customer 26,user26@mail.com,DELHI,2026-12-07
+C027,Customer 27,user27@mail.com,DELHI,2026-12-08
+C028,Customer 28,user28@mail.com,Bengaluru,2026-12-09
+C029,Customer 29,user29@mail.com,DELHI,2026-12-10
+C030,Customer 30,user30@mail.com,Chennai,2026-12-11
+C031,Customer 31,user31@mail.com, mumbai ,2026-12-12
+C032,Customer 32,user32@mail.com, mumbai ,2026-12-13
+C033,Customer 33,user33@mail.com, mumbai ,2026-12-14
+C034,Customer 34,user34@mail.com,Chennai,2026-12-15
+C035,Customer 35,user35@mail.com,DELHI,2026-12-16
+C036,Customer 36,user36@mail.com,Bengaluru,2026-12-17
+C037,Customer 37,user37@mail.com,DELHI,2026-12-18
+C038,Customer 38,user38@mail.com,Bengaluru,2026-12-19
+C039,Customer 39,user39@mail.com,DELHI,2026-12-20
+C040,Customer 40,user40@mail.com,DELHI,2026-12-01
