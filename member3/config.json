@@ -1,0 +1,9 @@
+{
+  "batch_name": "daily_sales",
+  "data_folder": "data",
+  "sales_file": "sales_orders.csv",
+  "output_folder": "output",
+  "min_valid_percent": 70,
+  "db": {"host": "localhost", "port": 3306, "user": "root",
+         "password": "YOUR_PASSWORD_HERE", "database": "NovaMart_ETL_DB"}
+}
